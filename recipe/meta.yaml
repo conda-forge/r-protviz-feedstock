@@ -1,4 +1,4 @@
-{% set version = "0.7.9" %}
+{% set version = "0.7.14" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,11 +9,11 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/protViz_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/protViz/protViz_{{ version }}.tar.gz
-  sha256: c7a9a1efead47140450c7cd72e1adaee1f432dee256c371dda766aa915c952f3
+  sha256: 4958c8a18a50b311293355a9f441c0e8b59c262afcd2e2bba651219c8064629b
 
 build:
   skip: true  # [r_base == "4.0"]
-  number: 2
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
@@ -48,8 +48,8 @@ test:
 about:
   home: https://github.com/protViz/protViz/
   license: GPL-3.0-only
-  summary: Helps with quality checks, visualizations  and analysis of mass spectrometry data, coming from proteomics  experiments. The package is developed, tested and used at the Functional  Genomics Center Zurich. We use this package mainly for prototyping,  teaching, and having fun with proteomics data. But it can also
-    be  used to do data analysis for small scale data sets.
+  summary: Helps with quality checks, visualizations  and analysis of mass spectrometry data, coming from proteomics  experiments. The package is developed, tested and used at the Functional  Genomics Center Zurich. We use this package mainly for prototyping,  teaching, and having fun with proteomics data. But it can 
+    also be  used to do data analysis for small scale data sets.
   license_family: GPL3
   license_file:
     - {{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-3
